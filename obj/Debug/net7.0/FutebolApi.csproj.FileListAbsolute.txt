@@ -123,3 +123,8 @@ C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\obj\Debug\net7.0\
 C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\obj\Debug\net7.0\FutebolApi.pdb
 C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\obj\Debug\net7.0\FutebolApi.genruntimeconfig.cache
 C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\obj\Debug\net7.0\ref\FutebolApi.dll
+C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\bin\Debug\net7.0\Microsoft.OpenApi.dll
+C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\bin\Debug\net7.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\GABRIELVALENGASILVA\software-visual-2025-2\FutebolApi\obj\Debug\net7.0\FutebolApi.MvcApplicationPartsAssemblyInfo.cs
