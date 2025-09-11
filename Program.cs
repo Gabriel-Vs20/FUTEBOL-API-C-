@@ -30,5 +30,31 @@ app.MapGet("/times/{id}", async (int id, AppDbContext db) => {
     return time is not null ? Results.Ok(time) : Results.NotFound("Time n existe");
 });
 
+app.MapPost("/times", async(AppDbContext db, Time novoTime) => {
+    
+    db.Times.Add(novoTime);
+    await db.SaveChangesAsync();
+    return Results.Created(" Time adicionado com sucesso! ", novoTime);
+
+});
+
+app.MapPut("/times/{id}", async(AppDbContext db, int id, Time timeAtualizado) => {
+
+    var time = await db.Times.FindAsync(id);
+    time.Nome = timeAtualizado.Nome;
+    time.Cidade = timeAtualizado.Cidade;
+    time.TitulosBrasileiros = timeAtualizado.TitulosBrasileiros;
+    time.TitulosMundiais = timeAtualizado.TitulosMundiais;
+    await db.SaveChangesAsync();
+    return Results.Ok();
+});
+
+app.MapDelete("/times/{id}", async(AppDbContext db, int id) => {
+    var time = await db.Times.FindAsync(id);
+    db.Times.Remove(time);
+    await db.SaveChangesAsync();
+    return Results.Ok();
+
+});
 
 app.Run();
